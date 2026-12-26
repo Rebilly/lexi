@@ -14,3 +14,7 @@ updates:
       directory: '/'
       schedule:
           interval: 'weekly'
+      # A new action release waits 3 days before a bump, as Renovate does in Rebilly/rebilly.
+      cooldown:
+          default-days: 3
+
